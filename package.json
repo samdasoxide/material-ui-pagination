@@ -12,12 +12,12 @@
     "url": "git+https://github.com/lo-tp/material-ui-pagination"
   },
   "main": "dist/index.js",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "scripts": {
     "prepublish": "better-npm-run build",
-    "build": "better-npm-run build",
+    "build": "node init && better-npm-run build",
     "webpack-package": "node_modules/webpack/bin/webpack.js--progress --colors --watch --config webpack.config.js",
-    "dev-server": "node example/hotLoader.js",
+    "dev-server": "node init && node example/hotLoader.js",
     "lint": "./node_modules/eslint/bin/eslint.js . --ext .jsx --ext js -c .eslintrc.js --ignore-path .eslintignore --fix",
     "test": "jest"
   },
@@ -29,8 +29,8 @@
   },
   "peerDependencies": {
     "material-ui": ">= 0.19.0 < 1.0.0",
-    "react": "^15.5.4",
-    "react-dom": "^15.5.4"
+    "react": ">=15.5.4",
+    "react-dom": ">=15.5.4"
   },
   "jest": {
     "testEnvironment": "jsdom"
